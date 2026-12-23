@@ -13,6 +13,7 @@
 
 | 项目 | 说明 |
 |---|---|
+| [radar-fall-monitor](https://github.com/Sanshui755/radar-fall-monitor) | **毫米波雷达跌倒监测系统**（STM32 + ESP32 双 MCU）：跌倒状态机、TinyFrame 协议解析、MQTT 断网补传、1000+ 单测 |
 | [esp32-silver-economy](https://github.com/Sanshui755/esp32-silver-economy) | 银发经济智能语音助手（ESP32-S3）：服药管理、多唤醒词、SOS、跌倒检测 |
 | [esp32-silver-economy-server](https://github.com/Sanshui755/esp32-silver-economy-server) | 配套 Java 服务端 + care 管理后台 |
 | [ESP32-Homework](https://github.com/Sanshui755/ESP32-Homework) | IoT Gateway 课程项目（ESP32-C3 多传感器网关，FreeRTOS） |
